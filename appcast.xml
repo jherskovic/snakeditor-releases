@@ -6,6 +6,16 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-pymode1.3</title>
+            <pubDate>Mon, 14 Dec 2026 20:53:19 +0000</pubDate>
+            <sparkle:version>483</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-pymode1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Snakeditor shows its release name as its version. Signed with Developer ID, notarized and stapled. macOS on Apple silicon.</p>
+<ul><li>The version that Finder, the About window and Sparkle's update windows show is the release name, such as <code>0.1.0-pymode1.3</code>, instead of <code>0.1.0</code> for every release. The build number still decides which version is newer.</li><li>This is the first release that a copy of <code>v0.1.0-pymode1.2</code> installs by itself: it downloads in the background and installs when you quit.</li></ul>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode1.3/Snakeditor-0.1.0.dmg" length="56794984" type="application/x-apple-diskimage" sparkle:edSignature="7wnn7lfq3ePHNki5t0oVsrmJCymMvM0WTmjQjRxff6Akp/5JB2Vf4c0yaS+oXcrrezEB90ZmpDw8KUUGt+JgDQ==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-pymode1.2</title>
             <pubDate>Mon, 14 Dec 2026 20:42:38 +0000</pubDate>
             <sparkle:version>482</sparkle:version>
