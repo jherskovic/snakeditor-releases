@@ -5,5 +5,18 @@
     <link>https://jherskovic.github.io/snakeditor-releases/appcast.xml</link>
     <description>Snakeditor updates</description>
     <language>en</language>
+        <item>
+            <title>Snakeditor v0.1.0-pymode1.2</title>
+            <pubDate>Mon, 14 Dec 2026 20:42:38 +0000</pubDate>
+            <sparkle:version>482</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Snakeditor now updates itself. Signed with Developer ID, notarized and stapled. macOS on Apple silicon.</p>
+<p>This is the first build with the updater, so install it by hand once. From then on the app checks for a new version once a day, downloads it in the background and installs it when you quit.</p>
+<p>New:</p>
+<ul><li>Updates through Sparkle 2. Snakeditor &gt; Check for Updates… checks at once. The setting <code>app.auto_update</code> turns the automatic check and download off.</li><li>Updates come from the public repository <a href="https://github.com/jherskovic/snakeditor-releases">jherskovic/snakeditor-releases</a>, which holds the signed disk images and the update feed. Each update is signed with an EdDSA key as well as Developer ID, and Sparkle refuses an image whose signature does not match.</li><li>The build number (<code>CFBundleVersion</code>) now grows with every release.</li></ul>
+<p>Also in this build, from <code>v0.1.0-pymode1.1</code>: File &gt; Open Recent, the Code menu, jumps that land a third of the way down, <code>sned --vim</code>, native panels for the documentation export and the Full Disk Access question.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode1.2/Snakeditor-0.1.0.dmg" length="58926331" type="application/x-apple-diskimage" sparkle:edSignature="0uGZ3iw50qahssKSSWwXLBFQkVVxCv4WMHEQB5jhlyvzZMR3PoI5PXaax1+nFVwfny9raTv4ZjwiU1oWoBnSAw==" />
+        </item>
   </channel>
 </rss>
