@@ -6,6 +6,16 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-pymode2.1</title>
+            <pubDate>Tue, 15 Dec 2026 17:33:11 +0000</pubDate>
+            <sparkle:version>498</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-pymode2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>A fix for vim mode after a restored session. Signed with Developer ID, notarized and stapled for macOS on Apple silicon. A Linux x86_64 archive is attached too.</p>
+<ul><li>Vim mode now applies to the files a saved session brings back. Before, starting <code>sned</code> with no file in a folder that had a saved session (with <code>--vim</code>, or with <code>vim.enabled</code> on in <code>settings.py</code>) showed the restored file without vim mode, so keys such as <code>i</code> went into the text. The status bar could still say NORMAL. It mostly showed in a terminal, where <code>sned</code> is often started with no file.</li></ul>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode2.1/Snakeditor-0.1.0.dmg" length="60911862" type="application/x-apple-diskimage" sparkle:edSignature="xlyJOQfO1SHN4bFQ6EG5TQmrSfqjwNFRDkZvFcks17nc/yBbQyj3B7csYSoBATQDDFe2I6B+xAvYzdgeamxoDg==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-pymode2</title>
             <pubDate>Tue, 15 Dec 2026 14:59:31 +0000</pubDate>
             <sparkle:version>497</sparkle:version>
