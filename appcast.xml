@@ -6,6 +6,16 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-pymode2</title>
+            <pubDate>Tue, 15 Dec 2026 14:59:31 +0000</pubDate>
+            <sparkle:version>497</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-pymode2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Python mode part 2: manage a project's environment from the editor. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li>Five new commands in Code &gt; Python and the command palette: Create Environment, Add Dependency, Add Dev Dependency, Remove Dependency and Sync Environment. Each runs the project's own tool (<code>uv</code>, <code>poetry</code>, or the environment's <code>python -m pip</code>) in a terminal of the bottom panel, where you can answer its questions.</li><li>Before anything runs, a confirm shows the exact command line and the folder it runs in. Nothing runs through a shell, and a requirement must be a package name with optional extras and an optional version, such as <code>httpx&gt;=0.27</code>.</li><li>One command at a time runs in each folder. When it ends, the environment is detected again, so the status bar and pyright see the change. A command that fails shows a warning with its exit code.</li><li>Remove Dependency lists the names the project declares, and also takes a name that is not listed.</li><li>Create Environment in a folder no tool manages offers <code>uv venv</code> or <code>python3 -m venv .venv</code>.</li><li>A <code>.venv</code> made by <code>uv venv</code> is its own kind of environment, <code>uv-venv</code>, and files in it run with <code>uv run</code>.</li><li>Pyright now starts in a folder that has only a <code>.venv</code>, <code>venv</code>, <code>uv.lock</code> or <code>poetry.lock</code>. Before, completion in a folder of scripts offered only words from open files, so <code>import</code> did not complete a module beside the file. It still asks for the project's permission first.</li></ul>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode2/Snakeditor-0.1.0.dmg" length="57852104" type="application/x-apple-diskimage" sparkle:edSignature="6BDaaLtS9htXy/dPV1Xre4Em/vyZ1hNt04bHMvGM4hM9t/Ck6z1NI6yvosWLtKr2VHHlF6Pg1+pNLxmbppsECA==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-pymode1.4</title>
             <pubDate>Tue, 15 Dec 2026 00:29:43 +0000</pubDate>
             <sparkle:version>487</sparkle:version>
