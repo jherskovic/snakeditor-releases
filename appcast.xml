@@ -11,8 +11,8 @@
             <sparkle:version>487</sparkle:version>
             <sparkle:shortVersionString>0.1.0-pymode1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Snakeditor on GPUI 0.3, update checks that work from a terminal launch, and a Linux build. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
-<ul><li>The interface now runs on GPUI 0.3.0, which draws with wgpu. Nothing should look or behave differently.</li><li>Updates now work when Snakeditor is started from a terminal. Started through the <code>sned</code> command, the app did not find its own update feed, so Check for Updates said the build had none. It now restarts itself from its real location inside the app.</li><li>A Linux build for x86_64 is attached: <code>snakeditor-0.1.0-x86_64-linux.tar.gz</code>. It needs glibc 2.28 or newer (AlmaLinux 8, Ubuntu 20.04 and later). Unpack it and run <code>bin/sned</code>. Without a display it opens the terminal frontend. On Linux there are no automatic updates. The terminal frontend was tested on AlmaLinux 8. The graphical frontend on Linux has not been tested yet.</li></ul>]]></description>
+            <description><![CDATA[<p>Snakeditor on GPUI 0.3, and update checks that work from a terminal launch. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li>The interface now runs on GPUI 0.3.0, which draws with wgpu. Nothing should look or behave differently.</li><li>Updates now work when Snakeditor is started from a terminal. Started through the <code>sned</code> command, the app did not find its own update feed, so Check for Updates said the build had none. It now restarts itself from its real location inside the app.</li></ul>]]></description>
             <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode1.4/Snakeditor-0.1.0.dmg" length="60121523" type="application/x-apple-diskimage" sparkle:edSignature="YVHDnHFJl1fmm6BbBPvH5JrOH8qHEOJJUD5ZJJN/vT6jP6dOBAgryWgvqd1lxU0vGi9LzP2taMBzE/ubVjMYAA==" />
         </item>
         <item>
