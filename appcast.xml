@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-pymode3</title>
+            <pubDate>Wed, 16 Dec 2026 04:31:16 +0000</pubDate>
+            <sparkle:version>523</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-pymode3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>A debugger for Python. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li>Breakpoints: <code>f9</code> or a click in the gutter's sign area toggles one. A red dot shows a breakpoint the debugger confirmed, a grey one a breakpoint it has not confirmed yet.</li><li>Debug File (Code &gt; Python &gt; Debug File) runs the current file under debugpy 1.8.22, which ships with the app, with the project's own environment. The program runs in a terminal of the panel.</li><li>When the program stops, the line is marked, the keyboard moves to the source, and the <code>*debug*</code> view shows the call stack, the variables and Evaluate. <code>enter</code> on a frame jumps to it, and <code>enter</code> on a variable expands it.</li><li>Keys: <code>f5</code> continue, <code>f10</code> step over (<code>ctrl-k ctrl-v</code> in the terminal frontend), <code>f11</code> step into, <code>shift-f11</code> step out, <code>shift-f5</code> stop. While a session runs, Run File's <code>f5</code> and <code>cmd-r</code> are off.</li><li>Debug sned Scripts debugs your own <code>settings.py</code> and <code>init.py</code>. It starts a second sned under the debugger, with your configuration and a private state folder, so a breakpoint in your configuration pauses that second sned and not the one you work in.</li><li><code>debug.stop_on</code> sets which exceptions stop the program: <code>uncaught</code> (the default), <code>raised</code> or <code>never</code>.</li><li>Guide 42, &quot;Debugging&quot;, covers the rest, including how to register an adapter for another language.</li></ul>
+<p>Known limits: undo does not bring back a breakpoint that an edit deleted, and the new terminal chords are untested in real terminals.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode3/Snakeditor-0.1.0-pymode3.dmg" length="65836201" type="application/x-apple-diskimage" sparkle:edSignature="SidkYPeO6sauO5haBruGxOqcGhkUN96GBDUSHwSn67twXmgY+c6i+OEFQpm6IMduzqWA6kZ/17qSybh2ekNXDg==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-pymode2.1</title>
             <pubDate>Tue, 15 Dec 2026 17:33:11 +0000</pubDate>
             <sparkle:version>498</sparkle:version>
