@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-pymode4</title>
+            <pubDate>Thu, 17 Dec 2026 01:31:11 +0000</pubDate>
+            <sparkle:version>548</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-pymode4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Debug This Editor: set breakpoints in your <code>init.py</code>, <code>settings.py</code> or any sned code, and pause the editor you work in. Signed with Developer ID, notarized and stapled for macOS on Apple silicon. A Linux x86_64 archive is attached too.</p>
+<ul><li>Code &gt; Python &gt; Debug This Editor (or the palette) opens a second sned as the debugger window. The editor you work in is the program: a breakpoint there pauses it, and the debugger window shows the stack, the variables and Evaluate. <code>f5</code> continues and <code>shift-f5</code> stops.</li><li>The editor connects out to the debugger window. It opens no network port of its own, and the link runs over a socket in a private folder only you can read.</li><li>To get out of any pause, end the debugger window: Stop, close it or kill it. The editor runs again at once. Keys you typed while it was paused apply after it continues.</li><li>Only uncaught exceptions stop the editor, because the editor raises and catches exceptions all the time. While attached, typing costs about 1.1 to 1.2 times as much; after a stop it is back to full speed.</li><li>In the terminal frontend the toast shows the script to run in another terminal for the debugger window.</li><li>Fixes: Debug sned Scripts no longer asks for Full Disk Access in its second window, and a second instance on Linux under Wayland finds the compositor. The cleanup of the debug folders that a quit left behind no longer stops at a folder the system already removed.</li><li>Guide 42, &quot;Debugging&quot;, has a new section, &quot;Debugging the running editor&quot;.</li></ul>
+<p>Known limits: the GUI path was tested by hand on macOS 27 and the terminal path by automated tests; the Wayland fix is tested by unit tests only. A debugpy update that changes its internals could bring back one stray pause after a debugger window was killed while paused (a test watches for it).</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-pymode4/Snakeditor-0.1.0.dmg" length="69002242" type="application/x-apple-diskimage" sparkle:edSignature="qvpqtTIUJ1cNdeve94phhEDDOvjpsGQCRP/Cn75TH73dTETmBy9oRhtlen/fr5E20iXQYBg88rX/neOb3/JABQ==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-pymode3</title>
             <pubDate>Wed, 16 Dec 2026 04:31:16 +0000</pubDate>
             <sparkle:version>523</sparkle:version>
