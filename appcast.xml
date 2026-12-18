@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-tabs</title>
+            <pubDate>Fri, 18 Dec 2026 05:08:37 +0000</pubDate>
+            <sparkle:version>595</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-tabs</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>macOS native tabs: each tab is a whole sned window in the system tab bar, the way Finder and Terminal tabs work. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li><code>cmd-t</code> opens a new tab, <code>cmd-n</code> a separate window, and <code>cmd-w</code> closes the tab after asking about unsaved files only that tab holds.</li><li><code>cmd-shift-]</code> and <code>cmd-shift-[</code> switch tabs, <code>cmd-1</code> to <code>cmd-8</code> pick one and <code>cmd-9</code> picks the last.</li><li>Each tab keeps its own splits and sidebar. A split shows one file at a time, and Switch Buffer changes it.</li><li>Session restore brings back the tab groups, their order and the splits inside each tab. A session saved with drawn tabs opens each extra tab as a native tab.</li><li><code>ui.native_tabs</code> is on by default on macOS. Turn it off to get the drawn tabs back. Linux and the terminal frontend keep the drawn tabs.</li><li>Guides &quot;Windows&quot;, &quot;Panes, tabs and the file tree&quot; and &quot;Sessions and crash recovery&quot; describe the new behaviour.</li></ul>
+<p>Known limits: after a restart the last tab of a group comes to the front, not the one you were on. The settings and About windows never join a tab group. The tab bar comes from AppKit, so its look follows the system and no theme colours it.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-tabs/Snakeditor-0.1.0.dmg" length="70962202" type="application/x-apple-diskimage" sparkle:edSignature="50aCjNZiUk/KvcvKwlbLszTGDVkLdmrBeOlkyB6CoXGY/jDhiWBQrQpuCGUaALGW5JpU+ZbtZSGP0TGa2CltDw==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-vim2</title>
             <pubDate>Fri, 18 Dec 2026 04:26:08 +0000</pubDate>
             <sparkle:version>578</sparkle:version>
