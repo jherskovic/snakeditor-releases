@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-vim2</title>
+            <pubDate>Fri, 18 Dec 2026 04:26:08 +0000</pubDate>
+            <sparkle:version>578</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-vim2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Vim mode tier 2: the commands that make vim mode a full editing environment. Signed with Developer ID, notarized and stapled for macOS on Apple silicon. A Linux x86_64 archive is attached too.</p>
+<ul><li>Block insert and append (<code>&lt;C-v&gt;</code> then <code>I</code> or <code>A</code>), <code>U</code>, <code>gJ</code>, <code>g?</code>, sentence motions <code>(</code> and <code>)</code>, and blocks over short lines that now match Vim.</li><li>Formatting: <code>gq</code> and <code>gw</code> with <code>vim.textwidth</code>, and <code>=</code> with sned's smart indent.</li><li>Text objects from syntax: <code>af</code>/<code>if</code>, <code>ac</code>/<code>ic</code>, <code>aa</code>/<code>ia</code> and more for 17 languages, read from tree-sitter (queries from nvim-treesitter-textobjects).</li><li>Global commands: <code>:g</code>, <code>:v</code>, <code>:normal</code>, <code>:m</code>, <code>:t</code>, <code>:j</code> and <code>:sort</code>, keeping Vim's line identity as lines join, move and split, with one undo for the whole run.</li><li>Marks across files: <code>A</code>-<code>Z</code> marks persist between sessions and follow a Save As; <code>gn</code>, <code>gN</code> and the changelist (<code>g;</code>, <code>g,</code>).</li><li>Surround (<code>ys</code>, <code>yss</code>, <code>cs</code>, <code>ds</code>, visual <code>S</code>) and comments (<code>gc</code>, <code>gcc</code>, <code>gC</code>, the <code>gc</code> object), with the comment string taken from the language at the caret.</li><li>Folds (<code>zc</code>, <code>zo</code>, <code>za</code>, <code>zM</code>, <code>zR</code>, <code>zj</code>, <code>zk</code>, <code>[z</code>, <code>]z</code>) and windows (<code>&lt;C-w&gt;</code> keys, <code>:sp</code>, <code>:vs</code>, <code>:new</code>, <code>:vnew</code>, <code>:close</code>, <code>:only</code>).</li><li>Filters: <code>:r file</code>, <code>:r !cmd</code>, <code>:!cmd</code>, <code>{range}!cmd</code>, <code>!{motion}</code> and <code>!!</code>. A filter keeps its program's output exactly; output that is not UTF-8 changes nothing.</li><li>Guide 36, &quot;Vim mode&quot;, has a section for each, and its list of the differences from Vim is generated from the test cases (2,482 cases checked against Vim 9.1).</li></ul>
+<p>Known limits: vim mode stays off by default. Visual <code>S</code> surrounds instead of changing lines (as in tpope's vim-surround). <code>:normal</code> reads key names such as <code>&lt;Esc&gt;</code>. A few blockwise register details with short lines still differ from Vim and are listed in guide 36.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-vim2/Snakeditor-0.1.0.dmg" length="72700128" type="application/x-apple-diskimage" sparkle:edSignature="pgO7IFnSmD/PWiJmgU1XTOdvnc7S/LutHlQXbhtMgkyPVlMCj8Mgiy130/BHi3DzLKlyJKF8G/5vqfMaRB72DA==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-pymode4</title>
             <pubDate>Thu, 17 Dec 2026 01:31:11 +0000</pubDate>
             <sparkle:version>548</sparkle:version>
