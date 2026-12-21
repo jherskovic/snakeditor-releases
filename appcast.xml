@@ -6,6 +6,18 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-m6a</title>
+            <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
+            <sparkle:version>622</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-m6a</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Remote files over ssh: open, edit and save files on another Apple-silicon Mac through your own ssh. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li>File &gt; Open Remote takes <code>ssh://[user@]host[:port]/abs/path</code>. A file opens in the window, and a folder becomes the window's folder in the file tree and the file finder. <code>sned ssh://host/path</code> works from the command line too.</li><li>sned installs its small <code>sned-server</code> on the other Mac itself, under <code>~/.sned/server</code>, on the first connect. Nothing listens on a port: the server talks over the ssh link and exits when it closes.</li><li>ssh reads your <code>~/.ssh/config</code> and your agent as usual. <code>remote.ssh</code> sets the ssh program and its options.</li><li>When the link drops, you keep typing. sned reconnects, and the <code>remote</code> status segment shows the state. A save whose answer never came stays unsaved until sned checks the file after the reconnect. You are never asked about your own save.</li><li>Save As of a remote file starts at its URL on the same host.</li><li>Project search, language servers, formatting, debugging, Python mode's run and the integrated terminal refuse remote files with a short message. Remote tools are the next milestone (M6b).</li><li>Guide 43, &quot;Remote files&quot;, describes it all.</li></ul>
+<p>Known limits: the remote must be an Apple-silicon Mac, and ssh cannot ask for a password or a passphrase (use a key and your agent). The Linux build cannot open remote files. A quit does not wait for a save whose outcome is unknown. A server whose network vanished with no clean close keeps running on the other Mac until sshd's keepalive ends it.</p>
+<p>Checked by hand over real ssh against macOS 27.3 and macOS 26.7.3: the first upload, the remote tree, a save, an edit made on the remote Mac reaching a clean buffer, typing while the link was down and saving after it came back, a stalled ssh during a save (the save stayed unsaved, then a save after the check landed), an ssh ControlPersist master, a login shell that prints to stdout (refused with a message naming the startup files) and to stderr (connects, the text lands in the remote log), and a host that is down.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-m6a/Snakeditor-0.1.0.dmg" length="71530705" type="application/x-apple-diskimage" sparkle:edSignature="hQOJVHDvr7KZe/DH31BeSRYXITFygf+IiltUh8Jxs0zfsQE8txp7m4tFhEy+rlAMG5VdtuXXyBR5dnXjTppmAg==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-tabs</title>
             <pubDate>Fri, 18 Dec 2026 05:08:37 +0000</pubDate>
             <sparkle:version>595</sparkle:version>
