@@ -6,6 +6,19 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-m6b1</title>
+            <pubDate>Wed, 23 Dec 2026 14:30:19 +0000</pubDate>
+            <sparkle:version>649</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-m6b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Programs on the remote host: language servers, formatters and the integrated terminal run on the other Mac for a remote file or folder. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li>A language server for a remote buffer runs on its host through <code>sned-server</code>, with your rights and your login environment there. The grant prompt names the host and the folder (<code>Start language servers for the project at host:/path?</code>) and is kept by that location. Every language feature goes through that session, and the paths it returns open on the same host.</li><li>A program registered with <code>cli_formatter</code>, and format on save, run on the host of the buffer.</li><li>A terminal opened with a remote folder or a remote file in front runs your login shell on that host, in that folder. It resizes with the panel, and full-screen programs work.</li><li>When the link drops, a remote terminal ends with one line saying so, and a language server ends with <code>link lost</code> and starts again after the reconnect.</li><li>Nothing sned started on the other Mac outlives the link. Its server ends every program it started when the link goes, and the next server cleans up after one that was killed.</li><li><code>process.run</code>, <code>which</code> and <code>login_env</code> take <code>host=</code>, and <code>Host.run</code> runs a program on a host.</li></ul>
+<p>Still local until the next milestone (M6b-2): find in files, Python mode, the debugger, the REPL's <code>!</code> lines and vim's filters. They refuse a remote file with a short message, as before.</p>
+<p>Known limits: the remote must be an Apple-silicon Mac, and ssh cannot ask for a password or a passphrase. The Linux build cannot open remote files. <code>lsp.path</code> and <code>terminal.shell</code> apply to the local host only.</p>
+<p>Checked by hand over real ssh against macOS 27.3 and macOS 26.7.3, on the development build and on this notarized build: a remote zsh terminal (typing, a resize seen by <code>stty size</code>, full-screen <code>top</code>, ctrl-c), killing the local ssh (the dropped line, the reconnect, a background job on the remote ended), pyright on the remote (the grant, diagnostics, a jump, a rename across two files saved there), <code>/usr/bin/expand</code> as format on save, <code>pkill sned-server</code> on the remote, and a quit with a remote terminal and pyright running, after which no sned process was left on either Mac.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-m6b1/Snakeditor-0.1.0.dmg" length="70638118" type="application/x-apple-diskimage" sparkle:edSignature="F2l/BmVRNos6ku4IQKdrN8PwNIFEmDA15kT07YbOtFmss9vd0rtA8wuIdaE7LUt73hPkLhq5Ag34QCDSL4ISDw==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-m6a</title>
             <pubDate>Mon, 21 Dec 2026 15:24:14 +0000</pubDate>
             <sparkle:version>622</sparkle:version>
