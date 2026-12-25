@@ -6,6 +6,18 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-m6b2</title>
+            <pubDate>Fri, 25 Dec 2026 20:55:34 +0000</pubDate>
+            <sparkle:version>688</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-m6b2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Python on the remote host: find and replace in files, Python mode, the debugger and shell commands run on the other Mac for a remote file or folder, and <code>sned file</code> in a remote terminal opens the file in the local editor. Signed with Developer ID, notarized and stapled for macOS on Apple silicon.</p>
+<ul><li>Find in files and replace in files work in a remote folder. The search runs on that host. The first one installs a small Python there, under <code>~/.sned/</code>.</li><li>Python mode works on a remote file: it finds the environment on that host, gives it to Pyright, runs the file in a remote terminal, and a click on a traceback opens the remote file.</li><li>Debug File debugs a program on the remote host, with breakpoints, stepping and Evaluate. debugpy is installed there on first use and needs Python 3.10 or newer. The connection goes through the ssh link, and the port on the remote host accepts only your own user.</li><li><code>sned file</code> and <code>sned file:12</code> in a remote terminal open the file in the editor window, and <code>EDITOR=sned git commit</code> waits for the message.</li><li>The REPL's <code>!</code> lines and vim's filters, <code>:r !</code> and <code>:!</code> run on the remote host when the file is there.</li><li>Closing a file that <code>sned</code> opened keeps the window when it has a running terminal, so a <code>git commit</code> in the panel can finish.</li><li>The first debugger stop now shows the file it stopped in. It could show the tab beside it.</li><li>Built with Rust 1.101.0.</li></ul>
+<p>Known limits: the remote must be an Apple-silicon Mac, and ssh cannot ask for a password or a passphrase. The Linux build cannot open remote files. A search covers one host at a time. Debug This Editor and Debug sned Scripts stay local. If the remote Mac has its own <code>sned</code> in <code>/usr/local/bin</code>, a terminal there may use that one. It reaches the same editor.</p>
+<p>Checked by hand over real ssh against macOS 27.3.1 and macOS 26.7.5, on this notarized build: a find that installs the runtime, a replace saved with Save All, a <code>.venv</code> made on the remote (detection, Pyright with its packages, Run File, a traceback click), Debug File with a breakpoint, a step and Evaluate, <code>sned file</code>, <code>sned file:3</code> and <code>git commit</code> in a remote terminal, a vim filter, a REPL <code>!</code> line, <code>pkill sned-server</code> on the remote, and a quit with a terminal running, after which no sned process and no listening port was left on either Mac.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-m6b2/Snakeditor-0.1.0.dmg" length="86961523" type="application/x-apple-diskimage" sparkle:edSignature="gkxqaX4f+ILkhUoOYq0/NcF7LZ9p+bjYzyiuOBXBZBm0iOZ3NgmDTxbdpG30hytjo36emSKBGaYZY3Xq71WOBA==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-m6b1</title>
             <pubDate>Wed, 23 Dec 2026 14:30:19 +0000</pubDate>
             <sparkle:version>649</sparkle:version>
