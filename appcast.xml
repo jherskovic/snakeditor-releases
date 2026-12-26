@@ -6,6 +6,20 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-m6c1</title>
+            <pubDate>Sat, 26 Dec 2026 20:34:22 +0000</pubDate>
+            <sparkle:version>728</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-m6c1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>The Linux window: menus, a title bar on GNOME, a trash that works, and a start that survives a failing graphics driver. Signed with Developer ID, notarized and stapled for macOS on Apple silicon. Linux archives for x86_64 and arm64 are attached too.</p>
+<p>On Linux:</p>
+<ul><li>The menus are in a row at the top of the window. <code>f10</code> opens them from the keyboard.</li><li>On GNOME, sned draws its own title bar, with the buttons where the desktop has them, resizing from the edges and the desktop's window menu.</li><li>When the graphics driver fails at the start, sned starts again by itself and draws in software. It remembers that. <code>SNED_GPU=auto</code> tries the driver again and <code>SNED_GPU=software</code> skips it.</li><li>Move to Trash uses the desktop's trash, so Files can restore what sned put there.</li><li>The code font is the system's fixed-pitch font.</li><li>Open and Save ask for the path in the window when the desktop has no file dialog.</li><li>Questions, such as the one about unsaved changes, follow the theme and work from the keyboard. Keys answer only after half a second without typing.</li></ul>
+<p>On every platform:</p>
+<ul><li>After a crash, unsaved text is offered again even when the new sned has the process number of the old one.</li></ul>
+<p>Known limits on Linux: remote files, automatic updates and packages (<code>.deb</code>, AppImage) are still missing. If the desktop's file dialog service takes a request and never answers, Save on that file waits until its window closes. A driver that hangs or shows a black window is not noticed, and <code>SNED_GPU=software</code> helps there. A window that was tiled and then maximized comes back at its tiled size.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-m6c1/Snakeditor-0.1.0.dmg" length="86639681" type="application/x-apple-diskimage" sparkle:edSignature="5l6nbj1syilNn6josHCky17sO/Ir0laYSm686f/QgGJAZnl5F8K5FGDH5AXR3fSGPx0ThTUK/iHxw+zRlh1XDA==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-m6b2</title>
             <pubDate>Fri, 25 Dec 2026 20:55:34 +0000</pubDate>
             <sparkle:version>688</sparkle:version>
