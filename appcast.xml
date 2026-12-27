@@ -6,6 +6,18 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-m6c3</title>
+            <pubDate>Sun, 27 Dec 2026 21:09:05 +0000</pubDate>
+            <sparkle:version>742</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-m6c3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Remote editing on Linux machines, and from the Linux editor. The macOS app is signed with Developer ID, notarized and stapled.</p>
+<ul><li><code>ssh://me@host/path</code> now opens files and folders on a Linux machine (x86_64 or arm64) as well as on an Apple silicon Mac. The file tree, terminals, language servers, formatters, search and replace, Python mode, the debugger and <code>sned FILE</code> in a remote terminal all work there.</li><li>The Linux editor opens remote files too, on Linux machines and on Macs.</li><li>Nothing to install on the other machine. The editor finds out what it is and puts its own small program there over your ssh.</li></ul>
+<p>The other machine needs glibc 2.28 or later, which means Debian 10, Ubuntu 20.04, RHEL 8 or newer. Alpine Linux and Intel Macs are refused with a message that says why. ssh has to work without asking for a password. The guide &quot;Remote files&quot; has the details.</p>
+<p>Downloads are larger, because every copy of the editor now holds the program for all three kinds of machine.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-m6c3/Snakeditor-0.1.0.dmg" length="110702076" type="application/x-apple-diskimage" sparkle:edSignature="irsVhSecRUD8Wk3NHabXBEaAnNkGfvn6Lmpl8q16iDN2HvCJJYaFHGlaXiIwJ2JUl52mkKwDF538wxQwW/N9Cg==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-m6c2</title>
             <pubDate>Sun, 27 Dec 2026 17:37:12 +0000</pubDate>
             <sparkle:version>733</sparkle:version>
