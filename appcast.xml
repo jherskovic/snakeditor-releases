@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-m6c2</title>
+            <pubDate>Sun, 27 Dec 2026 17:37:12 +0000</pubDate>
+            <sparkle:version>733</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-m6c2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Packages for Linux, on x86_64 and arm64. The macOS app is signed with Developer ID, notarized and stapled as before, with no changes to how it works.</p>
+<ul><li><code>.deb</code> and <code>.rpm</code> packages, and signed repositories for apt, dnf and zypper, so sned updates with the rest of the system. The setup commands are in the <a href="https://github.com/jherskovic/snakeditor-releases#linux">README</a>. Tested on Debian 13, Ubuntu 24.04, Fedora 43, openSUSE Leap 16 and AlmaLinux 8.</li><li>An AppImage, one file that runs from anywhere.</li><li>A Flatpak file. It runs outside the Flatpak sandbox, because an editor needs your shell and your tools. The sandbox does not protect you from it.</li><li>The plain archives are still there. In earlier Linux archives, 288 files of the debugger could be changed by every user of the machine. That is fixed, so replace an older copy that you unpacked for several users.</li></ul>
+<p>Known limits: <code>flatpak run io.github.jherskovic.snakeditor --tui</code> does not notice a new window size. The guide &quot;Start here&quot; has a link that does. The AppImage, the Flatpak file and the archives do not update themselves. Remote files on Linux are still missing.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-m6c2/Snakeditor-0.1.0.dmg" length="85839534" type="application/x-apple-diskimage" sparkle:edSignature="RA2Gi8DOq/LyWUwiWRw2kpogkD/tBm6kGXVgHbiXg5rAFDHBhZCZ9D3/OD+lIJfYABX78EVVt7DtzuW3eZaRDg==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-m6c1</title>
             <pubDate>Sat, 26 Dec 2026 20:34:22 +0000</pubDate>
             <sparkle:version>728</sparkle:version>
