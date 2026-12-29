@@ -1,0 +1,23 @@
+Package: snakeditor
+Architecture: arm64
+Version: 0.1.0-749
+Priority: optional
+Section: editors
+Maintainer: Snakeditor <packages@snakeditor.invalid>
+Installed-Size: 216133
+Depends: libc6 (>= 2.28), libgcc-s1 | libgcc1
+Recommends: libwayland-client0, libxkbcommon0, libxkbcommon-x11-0, libxcb1, libx11-xcb1, libvulkan1, mesa-vulkan-drivers, libegl1, libfontconfig1, fontconfig
+Filename: pool/snakeditor_0.1.0-749_arm64.deb
+Size: 75201592
+MD5sum: 16b4f98cd7702647afa695b560eaaefe
+SHA1: 49a754df01672c720ff7d95cfeeec47151e1bf45
+SHA256: d7fe2c81bd1222c0a3f2df2bd582fcaf24b8074420523d1952603adcb17b6f7b
+SHA512: cc565ab2879802e3046d3df2066a53d30ea492a3bb4dc8701491008f7241cf238832cebf1169f3cd7dc44a87f41acf7ed4f5607ca0c8f08b859de981aa9c89b9
+Homepage: https://github.com/jherskovic/snakeditor-releases
+Description: A programmer's editor that is built and changed in Python
+ Its commands, key bindings, menus and settings are Python, and you can read
+ and change them from inside the running editor. It has language servers, a
+ debugger, a terminal and vim mode, and it also runs in a terminal.
+ .
+ The recommended packages are for the window. "sned --tui" needs none of them.
+

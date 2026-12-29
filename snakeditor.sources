@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://raw.githubusercontent.com/jherskovic/snakeditor-releases/packages/apt
+Suites: stable
+Components: main
+Signed-By: /etc/apt/keyrings/snakeditor.asc
