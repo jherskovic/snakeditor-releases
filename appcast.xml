@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-coldstart</title>
+            <pubDate>Tue, 29 Dec 2026 18:20:28 +0000</pubDate>
+            <sparkle:version>749</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-coldstart</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Files named on the command line show up at once when the editor has to start first. The macOS app is signed with Developer ID, notarized and stapled.</p>
+<ul><li><code>sned a.py b.py</code> opens one tab for each file straight away, and each says <code>Loading a.py…</code> until its file is in. The empty <code>*scratch*</code> buffer no longer appears first. <code>sned --new-instance</code> and <code>sned --tui</code> do the same.</li><li>The editor no longer freezes while it starts. Hot reload used to parse all of the editor's own sources in the middle of startup. It now starts afterwards and reads them in the background. On an Apple silicon Mac three files open in about half a second, where it took 0.8 to 0.95 seconds before.</li><li>When a session is restored at the same start, the files you named stay in front of it.</li></ul>
+<p>A loading tab is read-only, so anything typed into it is dropped. If your <code>settings.py</code> or <code>init.py</code> mentions <code>native_tabs</code>, only the first file shows until your settings have run. The first start after an update still takes about a second and a half before a window appears, because Python compiles its files once.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-coldstart/Snakeditor-0.1.0.dmg" length="115410880" type="application/x-apple-diskimage" sparkle:edSignature="JVyDa0jQe5kUGHDUyX8qnY91KS7YbcV+/mMAkEAnI0V3NurH5ZDHeFMQaqVQo22kjtCpl1SSxlh2siFMaFEuCQ==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-django</title>
             <pubDate>Tue, 29 Dec 2026 14:21:39 +0000</pubDate>
             <sparkle:version>746</sparkle:version>
