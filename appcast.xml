@@ -6,6 +6,17 @@
     <description>Snakeditor updates</description>
     <language>en</language>
         <item>
+            <title>Snakeditor v0.1.0-django</title>
+            <pubDate>Tue, 29 Dec 2026 14:21:39 +0000</pubDate>
+            <sparkle:version>746</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-django</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Django's <code>manage.py</code> in Python mode, and programs in the terminal panel that take the keyboard. The macOS app is signed with Developer ID, notarized and stapled.</p>
+<ul><li>Open any file of a Django project, templates included, and <code>django</code> appears in the status bar. Click it, or use Code &gt; Python &gt; Django: Run manage.py Command, to pick a subcommand from the project's own list, with its arguments.</li><li>Each subcommand gets a terminal of its own, so <code>runserver</code> keeps running next to <code>migrate</code> or <code>test</code>. <code>ctrl-c</code> stops it.</li><li>Run File, Run File with Arguments, Rerun and Debug File give the keyboard to the program, so a script that asks for input gets what you type. The keyboard goes back to the editor when the program ends.</li><li>On macOS <code>ctrl-c</code> now reaches the program in the terminal panel. Before, the editor took it.</li><li>Go to Traceback reads the program that the panel shows.</li></ul>
+<p>Picking a command runs <code>manage.py help</code>, which loads the project's settings. Before that nothing in the project runs. Debugging <code>runserver</code> with breakpoints is not there yet. The guide &quot;Python mode&quot; has the details.</p>]]></description>
+            <enclosure url="https://github.com/jherskovic/snakeditor-releases/releases/download/v0.1.0-django/Snakeditor-0.1.0.dmg" length="115423866" type="application/x-apple-diskimage" sparkle:edSignature="bbxswydhqQRoxNFbXHtJUXwSvzocdfqmrvtvmwtLKKyoQ1hQoC4QJ/M91kid/56y94TL+7qoJhtMDXRoUVXWCw==" />
+        </item>
+        <item>
             <title>Snakeditor v0.1.0-m6c3</title>
             <pubDate>Sun, 27 Dec 2026 21:09:05 +0000</pubDate>
             <sparkle:version>742</sparkle:version>
